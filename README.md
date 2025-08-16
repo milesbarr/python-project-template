@@ -15,10 +15,9 @@ your next project.
 1. Clone the repository:
     ```bash
     git clone https://github.com/milesbarr/python-project-template.git
-    cd python-project-template
     ```
 2. Launch [Visual Studio Code](https://code.visualstudio.com) and open the project folder.
-3. If prompted, reopen the project in a development container.
+3. When prompted, click "Reopen in Container"
 4. Start coding!
 
 ## License
